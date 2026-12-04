@@ -1,0 +1,23 @@
+Rooftop Cats Native 5.0.1 — complete rebuildable source
+
+src contains the Objective-C native screensaver host, MetalKit compositor,
+Metal shader, audio, settings, persistence, native canvas shim, and cache loader.
+Resources/rooftop_cats.html contains the complete readable shared artwork and
+simulation source. JavaScriptCore executes it; no browser process is required.
+The startup caches are lossless scene data, not screenshots or placeholders.
+
+Requirements: macOS 11+, Python 3, and Apple's Xcode Command Line Tools.
+No third-party libraries or sibling projects are needed.
+
+After extracting into Downloads, run:
+python3 /Users/ghosty/Downloads/RooftopCats-Native-5.0.1/build.py
+
+The output is:
+/Users/ghosty/Downloads/RooftopCats-Native-5.0.1/build/RooftopCats.saver
+
+build.py locates all inputs relative to itself, so the extracted folder may
+also be moved elsewhere. Use --output with a new absolute path to build again.
+The build creates both Intel and Apple Silicon code and signs locally ad hoc.
+It does not install or launch anything. A changed scene regenerates its caches.
+Edit src/RooftopScene.metal for the GPU shader; edit native .m/.h files for
+the host, and Resources/rooftop_cats.html for the shared scene and simulation.

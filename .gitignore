@@ -1,0 +1,5 @@
+# build output and caches that build.py regenerates
+build/
+Resources/startup-cache/
+Resources/startup-cache-*/
+.DS_Store

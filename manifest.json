@@ -1,0 +1,49 @@
+{
+  "version": "1.3.1",
+  "hud": false,
+  "sceneSHA256": "c71a07edcd95e1321da442e8277ec345225f94dfd173164ae00a159276794467",
+  "htmlSHA256": "de16e550f5e6dff55c9fdb18b49f2898f53e3b0c035fbb5079e502f55227a39a",
+  "sourceResolution": [
+    1920,
+    1080
+  ],
+  "gpuOutputResolution": [
+    3840,
+    2160
+  ],
+  "sceneModules": {
+    "00-settings.js": "8d7545b35024a6964b9f2493367a3f6e04f9408be48456a2fb408684cbcdef0e",
+    "10-core.js": "f0c16b9f0fabeb0e9adf713812c42c7fcb89db22254934b9b56251a91f88cf4a",
+    "18-neighborhood-extension.js": "1b034c33457a9f31c8c2dacfaedbd1d1178e3173504cda38bb331dcbc3b81a22",
+    "19-detail-hooks.js": "1c019638802b908b5cfcf7ab7bd31b76daf2382112eef54900e7cb9eb3b4ea77",
+    "01-architecture.js": "9bee20f60d68f36ea8a191380832642a1605146f38a499bd3b202c125c6df590",
+    "02-animals.js": "f22569b080d3677932cac94f28494b4eac85882fb7377975393beabc69320822",
+    "03-greenery.js": "ccec1ce04d293f59d1c11f63d9672cfddfc65a7b50f26a8baddfb7378564f830",
+    "04-surfaces.js": "c966a95c83c7c137a5d87093cbe21c5e9b6e0c04e749fde37736c47f5934baea",
+    "11-west-life.js": "92816cfd8edea4b558fc5b428ba4175ea10ca43efe9b8ccdb9faab32ea86cb35",
+    "12-east-life.js": "16da6721c44fb898a295f77e1410d7ee4dcea6155e3196ae0c6fec603decb1ab",
+    "13-courtyard-life.js": "86a9abe0b9f4ebe3b4c65bb193e04c632d8b7e1cf698b876dce8d559422698c0",
+    "20-world.js": "5bb48dd2843a74bbb38d6c54fdf649d90c489ce9b132a9290b9dee6309c93589",
+    "30-atmosphere.js": "a6c6ace24dce8ab09461ce7268e93f31ebc45a66c8584a8c5541eccd763673a9",
+    "40-weather-residents.js": "92ed60219d30c598cb2720c1992fa35fc01e8c3ceab135df0e3d3d8a90564193",
+    "50-life.js": "f4133884e06d18970b4f238c6b3989f7035692cbb85651040c7e329b21d292d2",
+    "60-train-cats.js": "1d11edd917db1d16972b086d4f1dfa6c2436c4ad4250f5695282e727e7c823aa",
+    "70-neighborhood.js": "60a22fe61e507361d73942bb9d69ea70459ec36e6ab41861e7048ffcba0d47eb",
+    "80-render.js": "02d181214d381ddc34151d03f54bbc86547f615b262302908365f13026c79067",
+    "85-tv-performance.js": "af37ffe63828d599d6e8c7d8e1f6ebb65ef68316dfa860bdbaa371e18e63639a",
+    "86-native-metal.js": "8e4f47e286382c1e6a0c0294da5a41cbe4a69f63dab0b4a77ab11940b03ee8ce",
+    "90-loop.js": "fb1a125bdf2fd6ec3f7f3fcfc9c5083d0de6dc2029b6defd6b191825816f1c0e"
+  },
+  "macOS": {
+    "version": "5.0.1",
+    "build": "41",
+    "architectures": [
+      "x86_64",
+      "arm64"
+    ],
+    "signing": "ad hoc; verified",
+    "renderer": "MetalKit GPU compositor and presentation; JavaScriptCore simulation",
+    "startup": "lossless static surfaces and cloud geometry; no placeholder",
+    "sourceHTMLSHA256": "de16e550f5e6dff55c9fdb18b49f2898f53e3b0c035fbb5079e502f55227a39a"
+  }
+}
